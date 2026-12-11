@@ -90,9 +90,3 @@ Backend: http://localhost:5000
 7. The meeting appears in the calendar.
 8. Login as admin to see all users and meetings.
 
-## Helpful Terms
-
-- API: backend route the frontend calls, for example `/api/auth/login`.
-- Schema: the shape of a MongoDB document.
-- JWT: a login token kept by the browser after login.
-- Mongoose: a library that connects TypeScript/JavaScript code to MongoDB schemas.
